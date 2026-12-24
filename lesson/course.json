@@ -1,0 +1,15 @@
+{
+  "views": [
+    {
+      "key": "main",
+      "className": "w3 courses",
+      "markup": "<div id=\"studio\"></div><dialog id=\"sheet\"></dialog><div id=\"toast\" role=\"status\" aria-live=\"polite\" hidden></div><div id=\"paper\"></div>",
+      "entry": "week-three/src/courses/main.js",
+      "styles": [
+        "week-three/src/shared/base.css",
+        "week-three/src/courses/app.css"
+      ],
+      "constants": "main.json"
+    }
+  ]
+}
