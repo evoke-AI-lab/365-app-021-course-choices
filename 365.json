@@ -29,5 +29,42 @@
   "screenshots": [
     "https://raw.githubusercontent.com/evoke-AI-lab/365-app-021-course-choices/main/catalogue/preview.webp"
   ],
-  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-021-course-choices/main/catalogue/icon.png"
+  "icon": "https://raw.githubusercontent.com/evoke-AI-lab/365-app-021-course-choices/main/catalogue/icon.png",
+  "guide": {
+    "search": {
+      "zh-HK": [
+        "資歷架構",
+        "資歷級別",
+        "學分",
+        "升學",
+        "入學要求",
+        "查證",
+        "課程比較"
+      ],
+      "en": [
+        "qualifications framework",
+        "qualification levels",
+        "credits",
+        "study choices",
+        "entry requirements",
+        "verification"
+      ]
+    },
+    "classroom": {
+      "zh-HK": "請各組選兩個同級別的示例課程，先猜修讀時間會否相同，再分欄記錄學分、授課時數及入學要求。每項資料旁都要寫明出處。\n\n一人扮演參展院校代表，一人用提問單追問未有書面證明的資料。交換角色後，把已查證、口頭回覆和仍待跟進的事項分開。",
+      "en": "Choose two sample courses at the same level. Predict whether they take the same time, then compare credits, contact hours and entry requirements in separate columns. Record a source for each item.\n\nRole-play an education fair. Use the enquiry sheet to ask about missing evidence. Swap roles and distinguish written evidence, spoken replies and questions that still need follow-up."
+    },
+    "faq": [
+      {
+        "question": {
+          "zh-HK": "只有攤位人員的口頭回覆，可以當成已查證嗎？",
+          "en": "How should we record an answer given only at a booth?"
+        },
+        "answer": {
+          "zh-HK": "先記為口頭回覆，寫下要核對的具體問題。請對方指出正式課程資料的頁碼或網址，查閱後才補上書面依據。",
+          "en": "Mark it as a spoken reply and write down what needs checking. Ask for the relevant page or link and add written evidence after reading it."
+        }
+      }
+    ]
+  }
 }
